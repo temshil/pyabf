@@ -8,7 +8,7 @@ Python tools for analyzing whole-cell patch clamp recordings stored in Axon Bina
 |----------|-------------|
 | `plot_traces.py` | Visualize voltage and current traces from ABF recordings |
 | `patch_by_currents.py` | Extract electrophysiological features across multiple current injection steps |
-| `ap_waveform_analysis.py` | Quantify action potential waveform properties from a selected sweep |
+| `PatchClampAnalysisnalysis.py` | Quantify action potential waveform properties from a selected sweep |
 
 ---
 
@@ -73,7 +73,7 @@ Outputs:
 - `extracted_features.xlsx`
 - `average_across_currents.xlsx`
 
-### 3. ap_waveform_analysis.py
+### 3. PatchClampAnalysisnalysis.py
 
 Measures the first action potential from a selected sweep and extracts:
 - Latency
